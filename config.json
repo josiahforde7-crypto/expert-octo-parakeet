@@ -1,0 +1,41 @@
+{
+  "creator": {
+    "name": "Josiah Forde",
+    "handle": "@josiahtravelrn",
+    "platform": "TikTok",
+    "niche": "Travel Nurse Content",
+    "profession": "RN",
+    "agency": "Trisko Talent",
+    "location_type": "Travel"
+  },
+  "brand_deals": [
+    {
+      "brand": "BioSteel",
+      "code": "JOSIIAHFORDE",
+      "discount": "20%",
+      "category": "Hydration / Sports Nutrition",
+      "active": true
+    },
+    {
+      "brand": "BuckedUp",
+      "code": "JosiahRN7",
+      "discount": "20%",
+      "category": "Pre-Workout / Supplements",
+      "active": true
+    }
+  ],
+  "posting_goals": {
+    "frequency_per_week": 4,
+    "best_times": ["07:00", "12:00", "19:00", "21:00"],
+    "best_days": ["Tuesday", "Thursday", "Saturday", "Sunday"]
+  },
+  "content_pillars": [
+    "Travel Nurse Life",
+    "Nursing Education & Tips",
+    "Day in the Life",
+    "Packing & Housing",
+    "Pay & Finance",
+    "Brand Collabs",
+    "Lifestyle & Culture"
+  ]
+}

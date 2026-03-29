@@ -1,0 +1,118 @@
+{
+  "sets": {
+    "travel_nurse_core": {
+      "description": "Core travel nurse identity tags — use on every post",
+      "tags": [
+        "#travelnurse",
+        "#travelnursing",
+        "#travelnurselife",
+        "#travelRN",
+        "#nurselife",
+        "#RN",
+        "#registerednurse",
+        "#nursetok",
+        "#nursetiktok",
+        "#healthcareworker"
+      ]
+    },
+    "canadian_nurse": {
+      "description": "Canadian / international travel nurse angle",
+      "tags": [
+        "#canadiannurse",
+        "#canadiannursetok",
+        "#nursingcanada",
+        "#RNcanada",
+        "#internationaltravel",
+        "#travelnursecanada"
+      ]
+    },
+    "nursing_education": {
+      "description": "For educational / clinical tip content",
+      "tags": [
+        "#nursingtips",
+        "#nursingschool",
+        "#nursinglife",
+        "#clinicalnursing",
+        "#nursingeducation",
+        "#nursingskills",
+        "#medsurg",
+        "#nursingassessment",
+        "#h2iassessment",
+        "#nurseproblems",
+        "#studentnurse",
+        "#nursingclinicals"
+      ]
+    },
+    "day_in_life": {
+      "description": "Vlog / lifestyle travel nurse content",
+      "tags": [
+        "#dayinthelife",
+        "#dayinthelifeofanurse",
+        "#nursingvlog",
+        "#travelnursevlog",
+        "#hospitaldayinthelife",
+        "#12hourshift",
+        "#nightshift",
+        "#nurseshift"
+      ]
+    },
+    "packing_housing": {
+      "description": "Travel packing, stipends, housing content",
+      "tags": [
+        "#travelnursepacking",
+        "#travelnursehousing",
+        "#nurseapartment",
+        "#travelnursepay",
+        "#travelnursestipend",
+        "#packingwithme",
+        "#movingtips"
+      ]
+    },
+    "pay_finance": {
+      "description": "Pay packages, finance, career growth",
+      "tags": [
+        "#travelnursepay",
+        "#nursingpay",
+        "#travelnursepackage",
+        "#nursesalary",
+        "#nursefinance",
+        "#makingmoneyasnurse"
+      ]
+    },
+    "brand_integration": {
+      "description": "Sponsored / brand collab posts",
+      "tags": [
+        "#ad",
+        "#sponsored",
+        "#biosteel",
+        "#buckedup",
+        "#nursewellness",
+        "#nursehydration",
+        "#preworkout",
+        "#nursefuel"
+      ]
+    },
+    "viral_growth": {
+      "description": "Broad reach tags to attract new viewers",
+      "tags": [
+        "#fyp",
+        "#foryoupage",
+        "#foryou",
+        "#viral",
+        "#trending",
+        "#healthcare",
+        "#medicaltok",
+        "#blacknurse",
+        "#blacknursetok",
+        "#diversityinnursing"
+      ]
+    }
+  },
+  "recommended_combos": {
+    "education_post": ["nursing_education", "travel_nurse_core", "viral_growth"],
+    "vlog_post": ["day_in_life", "travel_nurse_core", "canadian_nurse", "viral_growth"],
+    "packing_post": ["packing_housing", "travel_nurse_core", "viral_growth"],
+    "brand_post": ["brand_integration", "travel_nurse_core", "viral_growth"],
+    "pay_post": ["pay_finance", "travel_nurse_core", "viral_growth"]
+  }
+}

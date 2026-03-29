@@ -1,0 +1,56 @@
+{
+  "active_deals": [
+    {
+      "brand": "BioSteel",
+      "code": "JOSIIAHFORDE",
+      "discount_offered": "20%",
+      "category": "Hydration / Sports Nutrition",
+      "commission_type": "affiliate",
+      "deliverables_per_month": 2,
+      "posts_completed": 0,
+      "notes": "Integrate naturally into shift prep, packing, and lifestyle content",
+      "content_ideas": [
+        "Hydration routine during 12-hour shift",
+        "What's in my nurse bag — BioSteel feature",
+        "Travel nurse packing — BioSteel as essential",
+        "Reaction / taste test with BioSteel flavors"
+      ]
+    },
+    {
+      "brand": "BuckedUp",
+      "code": "JosiahRN7",
+      "discount_offered": "20%",
+      "category": "Pre-Workout / Supplements",
+      "commission_type": "affiliate",
+      "deliverables_per_month": 2,
+      "posts_completed": 0,
+      "notes": "Best for pre-shift / gym content. Night shift nurse angle is strong here",
+      "content_ideas": [
+        "Pre-night shift routine — BuckedUp integration",
+        "How I stay energized as a travel nurse",
+        "Post-shift gym session with BuckedUp",
+        "Stim vs no-stim options breakdown"
+      ]
+    }
+  ],
+  "prospective_deals": [
+    {
+      "brand": "Furnished Finder",
+      "category": "Travel Nurse Housing",
+      "status": "reach_out",
+      "notes": "Very relevant to audience. DM or email their creator program."
+    },
+    {
+      "brand": "AMN Healthcare / Trusted Nurse Staffing",
+      "category": "Travel Nurse Agency",
+      "status": "reach_out",
+      "notes": "High CPM audience for agency sponsorships. Pitch travel nurse content stats."
+    },
+    {
+      "brand": "Figs Scrubs",
+      "category": "Nursing Apparel",
+      "status": "reach_out",
+      "notes": "Strong visual brand — great fit for day-in-life and packing content."
+    }
+  ]
+}

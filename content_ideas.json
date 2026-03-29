@@ -1,0 +1,136 @@
+{
+  "ideas": [
+    {
+      "id": "001",
+      "title": "How I landed my first travel nurse contract",
+      "pillar": "Travel Nurse Life",
+      "format": "Talking head / storytime",
+      "hook": "I got paid $3,000/week on my first travel contract — here's exactly how I did it",
+      "notes": "Cover: agency selection, compact license, first assignment location, pay breakdown",
+      "hashtag_combo": "vlog_post",
+      "status": "idea",
+      "priority": "high"
+    },
+    {
+      "id": "002",
+      "title": "What's actually in my travel nurse pay package (full breakdown)",
+      "pillar": "Pay & Finance",
+      "format": "Screen record + voiceover",
+      "hook": "Most nurses don't know what they're actually being paid — let me show you mine",
+      "notes": "Show: base rate, tax-free stipends, housing, meals, travel reimbursement",
+      "hashtag_combo": "pay_post",
+      "status": "idea",
+      "priority": "high"
+    },
+    {
+      "id": "003",
+      "title": "H2I assessment walkthrough for med-surg nurses",
+      "pillar": "Nursing Education & Tips",
+      "format": "Educational screen + talking head",
+      "hook": "Nervous about your H2I? I was too — watch this before your shift",
+      "notes": "Inspired by 30.1K pinned video — this format clearly works. Go deeper with step-by-step",
+      "hashtag_combo": "education_post",
+      "status": "idea",
+      "priority": "high"
+    },
+    {
+      "id": "004",
+      "title": "What I pack for a 13-week travel nurse assignment",
+      "pillar": "Packing & Housing",
+      "format": "Packing montage + voiceover",
+      "hook": "13 weeks, one suitcase. Here's everything I bring as a travel nurse",
+      "notes": "Include: scrubs, nursing shoes, personal items, tech setup, BioSteel mention (brand integration)",
+      "hashtag_combo": "packing_post",
+      "status": "idea",
+      "priority": "high"
+    },
+    {
+      "id": "005",
+      "title": "Day in my life: 12-hour night shift as a travel nurse",
+      "pillar": "Day in the Life",
+      "format": "Vlog / montage",
+      "hook": "5PM–5AM as a travel nurse — come with me",
+      "notes": "Film: pre-shift prep, commute, patient care moments (HIPAA compliant), BuckedUp pre-shift",
+      "hashtag_combo": "vlog_post",
+      "status": "idea",
+      "priority": "high"
+    },
+    {
+      "id": "006",
+      "title": "Canadian RN working in the US — what you need to know",
+      "pillar": "Travel Nurse Life",
+      "format": "Q&A / talking head",
+      "hook": "I'm a Canadian nurse working in the US and nobody talks about this process",
+      "notes": "Cover: NCLEX-RN, TN visa or green card process, CredentialStream, differences in practice",
+      "hashtag_combo": "vlog_post",
+      "status": "idea",
+      "priority": "medium"
+    },
+    {
+      "id": "007",
+      "title": "Travel nurse housing: furnished finder vs agency housing",
+      "pillar": "Packing & Housing",
+      "format": "Comparison / talking head",
+      "hook": "Agency housing vs finding your own — I did both. Here's the truth",
+      "notes": "Pros/cons of each. Show actual listings. Stipend math breakdown.",
+      "hashtag_combo": "packing_post",
+      "status": "idea",
+      "priority": "medium"
+    },
+    {
+      "id": "008",
+      "title": "BioSteel hydration routine during long hospital shifts",
+      "pillar": "Brand Collabs",
+      "format": "Lifestyle / talking head",
+      "hook": "12 hours on your feet — this is how I stay hydrated (code JOSIIAHFORDE for 20% off)",
+      "notes": "Authentic integration: show product at start of shift, mid-shift, how it fits in nurse bag",
+      "hashtag_combo": "brand_post",
+      "status": "idea",
+      "priority": "medium"
+    },
+    {
+      "id": "009",
+      "title": "BuckedUp pre-workout as a night shift nurse",
+      "pillar": "Brand Collabs",
+      "format": "Lifestyle / vlog snippet",
+      "hook": "Heading into a 12-hour night shift — here's what I take (code JosiahRN7 for 20% off)",
+      "notes": "Integrate naturally into pre-shift routine vlog. Authentic and low-key.",
+      "hashtag_combo": "brand_post",
+      "status": "idea",
+      "priority": "medium"
+    },
+    {
+      "id": "010",
+      "title": "Things nobody tells you before your first travel assignment",
+      "pillar": "Travel Nurse Life",
+      "format": "List / talking head",
+      "hook": "I wish someone told me these 5 things before my first travel contract",
+      "notes": "Topics: floating to other units, being treated as agency staff, making friends, documentation differences",
+      "hashtag_combo": "vlog_post",
+      "status": "idea",
+      "priority": "medium"
+    },
+    {
+      "id": "011",
+      "title": "How I manage money as a travel nurse (tax home, stipends, savings)",
+      "pillar": "Pay & Finance",
+      "format": "Finance explainer / whiteboard style",
+      "hook": "Travel nurses can make $80K–$150K/year — but the tax stuff will catch you",
+      "notes": "Tax home concept, keeping receipts, travel nurse accountants, savings rate",
+      "hashtag_combo": "pay_post",
+      "status": "idea",
+      "priority": "low"
+    },
+    {
+      "id": "012",
+      "title": "POV: Starting a new travel assignment at an unfamiliar hospital",
+      "pillar": "Day in the Life",
+      "format": "POV / immersive vlog",
+      "hook": "POV: Day 1 at a brand new hospital as a travel nurse",
+      "notes": "Orientation day experience, badge pickup, unit tour, first patient assignment jitters",
+      "hashtag_combo": "vlog_post",
+      "status": "idea",
+      "priority": "low"
+    }
+  ]
+}
